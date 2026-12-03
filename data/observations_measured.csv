@@ -1,0 +1,386 @@
+mat,spec,side,idx,s,L
+Neat CFRP 8- to 6-ply,C8(1),Top,0,457.8,0.028
+Neat CFRP 8- to 6-ply,C8(1),Top,1,613.6,0.12697674
+Neat CFRP 8- to 6-ply,C8(1),Top,2,821.1,0.2292093
+Neat CFRP 8- to 6-ply,C8(1),Top,3,1042.7,0.30378641
+Neat CFRP 8- to 6-ply,C8(1),Top,4,1429.9,5.66048544
+Neat CFRP 8- to 6-ply,C8(1),Top,5,1470.0,6.7723301
+Neat CFRP 8- to 6-ply,C8(1),Top,6,1480.4,8.06359223
+Neat CFRP 8- to 6-ply,C8(1),Top,7,1483.1,8.30009709
+Neat CFRP 8- to 6-ply,C8(1),Top,8,1498.8,9.00757282
+Neat CFRP 8- to 6-ply,C8(1),Top,9,1274.5,0.33029126
+Neat CFRP 8- to 6-ply,C8(1),Top,10,1392.9,1.10368932
+Neat CFRP 8- to 6-ply,C8(1),Bottom,0,457.8,0.02409302
+Neat CFRP 8- to 6-ply,C8(1),Bottom,1,613.6,0.08465116
+Neat CFRP 8- to 6-ply,C8(1),Bottom,2,821.1,0.09702326
+Neat CFRP 8- to 6-ply,C8(1),Bottom,3,1042.7,0.13524272
+Neat CFRP 8- to 6-ply,C8(1),Bottom,4,1274.5,0.17330097
+Neat CFRP 8- to 6-ply,C8(1),Bottom,5,1392.9,1.15058252
+Neat CFRP 8- to 6-ply,C8(1),Bottom,6,1429.9,4.9992233
+Neat CFRP 8- to 6-ply,C8(1),Bottom,7,1470.0,5.76582524
+Neat CFRP 8- to 6-ply,C8(1),Bottom,8,1480.4,7.65582524
+Neat CFRP 8- to 6-ply,C8(1),Bottom,9,1483.1,7.83592233
+Neat CFRP 8- to 6-ply,C8(1),Bottom,10,1498.8,8.89543689
+Neat CFRP 8- to 6-ply,C8(2),Top,0,433.9,0.04145251
+Neat CFRP 8- to 6-ply,C8(2),Top,1,675.5,0.14391061
+Neat CFRP 8- to 6-ply,C8(2),Top,2,726.3,0.17910615
+Neat CFRP 8- to 6-ply,C8(2),Top,3,853.1,0.26592179
+Neat CFRP 8- to 6-ply,C8(2),Top,4,1115.9,0.29642458
+Neat CFRP 8- to 6-ply,C8(2),Top,5,1293.5,2.10391061
+Neat CFRP 8- to 6-ply,C8(2),Top,6,1337.8,3.65173184
+Neat CFRP 8- to 6-ply,C8(2),Top,7,1371.1,4.88044693
+Neat CFRP 8- to 6-ply,C8(2),Top,8,1372.2,4.89765363
+Neat CFRP 8- to 6-ply,C8(2),Top,9,1383.2,5.8322905
+Neat CFRP 8- to 6-ply,C8(2),Top,10,1393.5,6.4196648
+Neat CFRP 8- to 6-ply,C8(2),Top,11,1455.3,7.6147486
+Neat CFRP 8- to 6-ply,C8(2),Top,12,1468.4,9.23530726
+Neat CFRP 8- to 6-ply,C8(2),Top,13,1485.9,11.327486
+Neat CFRP 8- to 6-ply,C8(2),Top,14,1495.2,12.9848045
+Neat CFRP 8- to 6-ply,C8(2),Top,15,1496.3,14.3355307
+Neat CFRP 8- to 6-ply,C8(2),Bottom,0,726.3,0.16268156
+Neat CFRP 8- to 6-ply,C8(2),Bottom,1,853.1,0.34256983
+Neat CFRP 8- to 6-ply,C8(2),Bottom,2,1115.9,0.78759777
+Neat CFRP 8- to 6-ply,C8(2),Bottom,3,1293.5,2.26815642
+Neat CFRP 8- to 6-ply,C8(2),Bottom,4,1308.3,3.51955307
+Neat CFRP 8- to 6-ply,C8(2),Bottom,5,1337.8,4.13195531
+Neat CFRP 8- to 6-ply,C8(2),Bottom,6,1371.1,5.40837989
+Neat CFRP 8- to 6-ply,C8(2),Bottom,7,1372.2,5.78379888
+Neat CFRP 8- to 6-ply,C8(2),Bottom,8,1383.2,5.79240223
+Neat CFRP 8- to 6-ply,C8(2),Bottom,9,1393.5,6.09430168
+Neat CFRP 8- to 6-ply,C8(2),Bottom,10,1420.3,6.93743017
+Neat CFRP 8- to 6-ply,C8(2),Bottom,11,1455.3,7.50759777
+Neat CFRP 8- to 6-ply,C8(2),Bottom,12,1468.4,9.0827933
+Neat CFRP 8- to 6-ply,C8(2),Bottom,13,1485.9,11.2422346
+Neat CFRP 8- to 6-ply,C8(2),Bottom,14,1495.2,12.5648045
+Neat CFRP 8- to 6-ply,C8(2),Bottom,15,1496.3,14.2502793
+Neat CFRP 8- to 6-ply,C8(3),Top,0,650.8,0.11659016
+Neat CFRP 8- to 6-ply,C8(3),Top,1,753.8,0.43790164
+Neat CFRP 8- to 6-ply,C8(3),Top,2,856.9,0.53293333
+Neat CFRP 8- to 6-ply,C8(3),Top,3,1008.0,1.32010101
+Neat CFRP 8- to 6-ply,C8(3),Top,4,1187.9,2.25063634
+Neat CFRP 8- to 6-ply,C8(3),Top,5,1466.0,3.22553998
+Neat CFRP 8- to 6-ply,C8(3),Top,6,1497.0,4.41029373
+Neat CFRP 8- to 6-ply,C8(3),Top,7,1524.8,5.8936342
+Neat CFRP 8- to 6-ply,C8(3),Top,8,1558.4,7.459116
+Neat CFRP 8- to 6-ply,C8(3),Top,9,1571.2,8.49337724
+Neat CFRP 8- to 6-ply,C8(3),Top,10,1599.0,9.610979
+Neat CFRP 8- to 6-ply,C8(3),Bottom,0,311.8,0.28248889
+Neat CFRP 8- to 6-ply,C8(3),Bottom,1,447.4,0.32106667
+Neat CFRP 8- to 6-ply,C8(3),Bottom,2,650.8,0.36170492
+Neat CFRP 8- to 6-ply,C8(3),Bottom,3,856.9,0.45546667
+Neat CFRP 8- to 6-ply,C8(3),Bottom,4,1008.0,1.15393939
+Neat CFRP 8- to 6-ply,C8(3),Bottom,5,1187.9,2.13963532
+Neat CFRP 8- to 6-ply,C8(3),Bottom,6,1466.0,3.17509571
+Neat CFRP 8- to 6-ply,C8(3),Bottom,7,1497.0,4.45458179
+Neat CFRP 8- to 6-ply,C8(3),Bottom,8,1505.0,5.16747258
+Neat CFRP 8- to 6-ply,C8(3),Bottom,9,1524.8,7.00575952
+Neat CFRP 8- to 6-ply,C8(3),Bottom,10,1558.4,7.43984945
+Neat CFRP 8- to 6-ply,C8(3),Bottom,11,1571.2,8.39616637
+Neat CFRP 8- to 6-ply,C8(3),Bottom,12,1599.0,9.5137681
+Neat CFRP 12- to 8-ply,C12(4),Top,0,521.9,0.44903704
+Neat CFRP 12- to 8-ply,C12(4),Top,1,642.2,0.53096296
+Neat CFRP 12- to 8-ply,C12(4),Top,2,802.8,0.64539589
+Neat CFRP 12- to 8-ply,C12(4),Top,3,1033.4,2.12340176
+Neat CFRP 12- to 8-ply,C12(4),Top,4,1058.8,2.85419355
+Neat CFRP 12- to 8-ply,C12(4),Top,5,1112.6,3.47495601
+Neat CFRP 12- to 8-ply,C12(4),Top,6,1125.6,5.63366569
+Neat CFRP 12- to 8-ply,C12(4),Top,7,1152.9,7.18557185
+Neat CFRP 12- to 8-ply,C12(4),Top,8,1166.0,7.20199413
+Neat CFRP 12- to 8-ply,C12(4),Top,9,1185.6,8.12328446
+Neat CFRP 12- to 8-ply,C12(4),Top,10,1187.5,10.1547214
+Neat CFRP 12- to 8-ply,C12(4),Top,11,1189.4,11.8339003
+Neat CFRP 12- to 8-ply,C12(4),Bottom,0,521.9,0.47185185
+Neat CFRP 12- to 8-ply,C12(4),Bottom,1,802.8,0.47214076
+Neat CFRP 12- to 8-ply,C12(4),Bottom,2,1033.4,1.59131965
+Neat CFRP 12- to 8-ply,C12(4),Bottom,3,1058.8,1.59131965
+Neat CFRP 12- to 8-ply,C12(4),Bottom,4,1112.6,3.18428152
+Neat CFRP 12- to 8-ply,C12(4),Bottom,5,1121.8,3.90768328
+Neat CFRP 12- to 8-ply,C12(4),Bottom,6,1125.6,5.30193548
+Neat CFRP 12- to 8-ply,C12(4),Bottom,7,1152.9,5.88985337
+Neat CFRP 12- to 8-ply,C12(4),Bottom,8,1166.0,6.85055718
+Neat CFRP 12- to 8-ply,C12(4),Bottom,9,1185.6,7.95167155
+Neat CFRP 12- to 8-ply,C12(4),Bottom,10,1187.5,8.79167155
+Neat CFRP 12- to 8-ply,C12(4),Bottom,11,1189.4,11.6622874
+Neat CFRP 12- to 8-ply,C12(5),Top,0,397.3,0.064
+Neat CFRP 12- to 8-ply,C12(5),Top,1,432.0,0.10133333
+Neat CFRP 12- to 8-ply,C12(5),Top,2,596.5,0.17813333
+Neat CFRP 12- to 8-ply,C12(5),Top,3,662.7,0.2368
+Neat CFRP 12- to 8-ply,C12(5),Top,4,664.0,0.3872
+Neat CFRP 12- to 8-ply,C12(5),Top,5,799.0,0.56853333
+Neat CFRP 12- to 8-ply,C12(5),Top,6,923.1,1.44213333
+Neat CFRP 12- to 8-ply,C12(5),Top,7,1066.4,3.73546667
+Neat CFRP 12- to 8-ply,C12(5),Top,8,1126.2,5.33653333
+Neat CFRP 12- to 8-ply,C12(5),Top,9,1140.3,6.96426667
+Neat CFRP 12- to 8-ply,C12(5),Top,10,1180.8,7.85066667
+Neat CFRP 12- to 8-ply,C12(5),Top,11,1184.1,9.7525333
+Neat CFRP 12- to 8-ply,C12(5),Top,12,1215.6,12.1098667
+Neat CFRP 12- to 8-ply,C12(5),Bottom,0,923.1,1.12746667
+Neat CFRP 12- to 8-ply,C12(5),Bottom,1,934.6,1.26506667
+Neat CFRP 12- to 8-ply,C12(5),Bottom,2,1066.4,3.46773333
+Neat CFRP 12- to 8-ply,C12(5),Bottom,3,1126.2,5.17013333
+Neat CFRP 12- to 8-ply,C12(5),Bottom,4,1140.3,6.86293333
+Neat CFRP 12- to 8-ply,C12(5),Bottom,5,1180.8,8.43626667
+Neat CFRP 12- to 8-ply,C12(5),Bottom,6,1184.1,9.7109333
+Neat CFRP 12- to 8-ply,C12(5),Bottom,7,1215.6,12.2314667
+Neat CFRP 12- to 8-ply,C12(6),Top,0,367.5,0.0189
+Neat CFRP 12- to 8-ply,C12(6),Top,1,571.1,0.021
+Neat CFRP 12- to 8-ply,C12(6),Top,2,858.5,0.4746
+Neat CFRP 12- to 8-ply,C12(6),Top,3,993.0,0.6279
+Neat CFRP 12- to 8-ply,C12(6),Top,4,1052.5,0.7875
+Neat CFRP 12- to 8-ply,C12(6),Top,5,1129.3,3.0429
+Neat CFRP 12- to 8-ply,C12(6),Top,6,1143.4,4.68195
+Neat CFRP 12- to 8-ply,C12(6),Top,7,1157.5,5.4453
+Neat CFRP 12- to 8-ply,C12(6),Bottom,0,367.5,0.0189
+Neat CFRP 12- to 8-ply,C12(6),Bottom,1,571.1,0.02625
+Neat CFRP 12- to 8-ply,C12(6),Bottom,2,621.0,0.0294
+Neat CFRP 12- to 8-ply,C12(6),Bottom,3,908.5,0.19635
+Neat CFRP 12- to 8-ply,C12(6),Bottom,4,978.9,0.75075
+Neat CFRP 12- to 8-ply,C12(6),Bottom,5,1052.5,0.7707
+Neat CFRP 12- to 8-ply,C12(6),Bottom,6,1129.3,3.40095
+Neat CFRP 12- to 8-ply,C12(6),Bottom,7,1143.4,5.50095
+CFRP with rCF 8- to 6-ply,rCF8(19),Top,0,441.0,0.0449697
+CFRP with rCF 8- to 6-ply,rCF8(19),Top,1,483.1,0.08060606
+CFRP with rCF 8- to 6-ply,rCF8(19),Top,2,526.2,0.2613333
+CFRP with rCF 8- to 6-ply,rCF8(19),Top,3,591.8,0.28763636
+CFRP with rCF 8- to 6-ply,rCF8(19),Top,4,733.5,0.42593939
+CFRP with rCF 8- to 6-ply,rCF8(19),Top,5,783.8,0.80612346
+CFRP with rCF 8- to 6-ply,rCF8(19),Top,6,809.2,1.2135545
+CFRP with rCF 8- to 6-ply,rCF8(19),Top,7,1022.2,2.06616114
+CFRP with rCF 8- to 6-ply,rCF8(19),Top,8,1052.4,2.27184834
+CFRP with rCF 8- to 6-ply,rCF8(19),Top,9,1288.9,2.49279621
+CFRP with rCF 8- to 6-ply,rCF8(19),Top,10,1511.1,2.7436019
+CFRP with rCF 8- to 6-ply,rCF8(19),Top,11,1783.5,4.033478673
+CFRP with rCF 8- to 6-ply,rCF8(19),Bottom,0,616.2,0.38690909
+CFRP with rCF 8- to 6-ply,rCF8(19),Bottom,1,956.7,0.39806453
+CFRP with rCF 8- to 6-ply,rCF8(19),Bottom,2,1196.5,0.58258065
+CFRP with rCF 8- to 6-ply,rCF8(19),Bottom,3,1272.7,2.19354839
+CFRP with rCF 8- to 6-ply,rCF8(19),Bottom,4,1296.1,3.05548387
+CFRP with rCF 8- to 6-ply,rCF8(19),Bottom,5,1432.6,3.29225806
+CFRP with rCF 8- to 6-ply,rCF8(19),Bottom,6,1555.6,3.64985274
+CFRP with rCF 8- to 6-ply,rCF8(19),Bottom,7,1686.4,4.26767882
+CFRP with rCF 8- to 6-ply,rCF8(19),Bottom,8,1783.5,4.40843969
+CFRP with rCF 8- to 6-ply,rCF8(20),Top,0,320.6,0.03966667
+CFRP with rCF 8- to 6-ply,rCF8(20),Top,1,558.0,0.175
+CFRP with rCF 8- to 6-ply,rCF8(20),Top,2,923.3,0.672
+CFRP with rCF 8- to 6-ply,rCF8(20),Top,3,1208.2,1.22966667
+CFRP with rCF 8- to 6-ply,rCF8(20),Top,4,1263.2,3.65633333
+CFRP with rCF 8- to 6-ply,rCF8(20),Top,5,1584.8,4.76233333
+CFRP with rCF 8- to 6-ply,rCF8(20),Bottom,0,923.3,0.16488889
+CFRP with rCF 8- to 6-ply,rCF8(20),Bottom,1,1208.2,1.76088889
+CFRP with rCF 8- to 6-ply,rCF8(20),Bottom,2,1263.2,3.25888889
+CFRP with rCF 8- to 6-ply,rCF8(20),Bottom,3,1584.8,3.556
+CFRP with rCF 8- to 6-ply,rCF8(18),Top,0,725.3,0.22
+CFRP with rCF 8- to 6-ply,rCF8(18),Top,1,940.8,0.4064
+CFRP with rCF 8- to 6-ply,rCF8(18),Top,2,1036.3,0.6664
+CFRP with rCF 8- to 6-ply,rCF8(18),Top,3,1558.1,3.6744
+CFRP with rCF 8- to 6-ply,rCF8(18),Top,4,1821.8,4.1584
+CFRP with rCF 8- to 6-ply,rCF8(18),Bottom,0,390.6,0.0736
+CFRP with rCF 8- to 6-ply,rCF8(18),Bottom,1,475.5,0.124
+CFRP with rCF 8- to 6-ply,rCF8(18),Bottom,2,725.3,0.4936
+CFRP with rCF 8- to 6-ply,rCF8(18),Bottom,3,940.8,0.816
+CFRP with rCF 8- to 6-ply,rCF8(18),Bottom,4,1036.3,3.0016
+CFRP with rCF 8- to 6-ply,rCF8(18),Bottom,5,1558.1,3.8176
+CFRP with rCF 8- to 6-ply,rCF8(18),Bottom,6,1821.8,4.0248
+CFRP with rCF 12- to 8-ply,rCF12(4),Top,0,466.1,0.06311475
+CFRP with rCF 12- to 8-ply,rCF12(4),Top,1,499.8,0.22262295
+CFRP with rCF 12- to 8-ply,rCF12(4),Top,2,525.0,0.46131148
+CFRP with rCF 12- to 8-ply,rCF12(4),Top,3,703.4,1.93131148
+CFRP with rCF 12- to 8-ply,rCF12(4),Top,4,753.8,2.36967213
+CFRP with rCF 12- to 8-ply,rCF12(4),Top,5,1001.8,3.90852459
+CFRP with rCF 12- to 8-ply,rCF12(4),Top,6,1170.6,4.24590164
+CFRP with rCF 12- to 8-ply,rCF12(4),Top,7,1212.5,5.09278689
+CFRP with rCF 12- to 8-ply,rCF12(4),Top,8,1303.3,5.93393443
+CFRP with rCF 12- to 8-ply,rCF12(4),Top,9,1361.1,8.77983607
+CFRP with rCF 12- to 8-ply,rCF12(4),Top,10,1382.7,8.9852459
+CFRP with rCF 12- to 8-ply,rCF12(4),Top,11,1410.8,10.4908197
+CFRP with rCF 12- to 8-ply,rCF12(4),Top,12,1477.5,10.8867213
+CFRP with rCF 12- to 8-ply,rCF12(4),Top,13,1543.1,11.8322951
+CFRP with rCF 12- to 8-ply,rCF12(4),Bottom,0,466.1,0.33622951
+CFRP with rCF 12- to 8-ply,rCF12(4),Bottom,1,499.8,0.39016393
+CFRP with rCF 12- to 8-ply,rCF12(4),Bottom,2,525.0,0.73786775
+CFRP with rCF 12- to 8-ply,rCF12(4),Bottom,3,703.4,2.14704918
+CFRP with rCF 12- to 8-ply,rCF12(4),Bottom,4,753.8,2.86081967
+CFRP with rCF 12- to 8-ply,rCF12(4),Bottom,5,1001.8,4.04393443
+CFRP with rCF 12- to 8-ply,rCF12(4),Bottom,6,1170.6,6.1852459
+CFRP with rCF 12- to 8-ply,rCF12(4),Bottom,7,1303.3,8.35983607
+CFRP with rCF 12- to 8-ply,rCF12(4),Bottom,8,1361.1,8.76721311
+CFRP with rCF 12- to 8-ply,rCF12(4),Bottom,9,1382.7,9.7781967
+CFRP with rCF 12- to 8-ply,rCF12(4),Bottom,10,1410.8,11.1414754
+CFRP with rCF 12- to 8-ply,rCF12(4),Bottom,11,1477.5,12.334918
+CFRP with rCF 12- to 8-ply,rCF12(4),Bottom,12,1543.1,13.7739344
+CFRP with rCF 12- to 8-ply,rCF12(5),Top,0,524.5,0.2034188
+CFRP with rCF 12- to 8-ply,rCF12(5),Top,1,632.3,1.07094017
+CFRP with rCF 12- to 8-ply,rCF12(5),Top,2,779.2,1.86307692
+CFRP with rCF 12- to 8-ply,rCF12(5),Top,3,1009.9,4.41299145
+CFRP with rCF 12- to 8-ply,rCF12(5),Top,4,1307.6,6.40888889
+CFRP with rCF 12- to 8-ply,rCF12(5),Top,5,1416.1,8.24564103
+CFRP with rCF 12- to 8-ply,rCF12(5),Top,6,1484.1,15.1307692
+CFRP with rCF 12- to 8-ply,rCF12(5),Bottom,0,392.1,0.09931624
+CFRP with rCF 12- to 8-ply,rCF12(5),Bottom,1,524.5,0.12205128
+CFRP with rCF 12- to 8-ply,rCF12(5),Bottom,2,632.3,1.35333333
+CFRP with rCF 12- to 8-ply,rCF12(5),Bottom,3,779.2,2.16222222
+CFRP with rCF 12- to 8-ply,rCF12(5),Bottom,4,1200.2,3.19008547
+CFRP with rCF 12- to 8-ply,rCF12(5),Bottom,5,1268.9,4.03128205
+CFRP with rCF 12- to 8-ply,rCF12(5),Bottom,6,1307.6,6.1025641
+CFRP with rCF 12- to 8-ply,rCF12(5),Bottom,7,1416.1,9.24119658
+CFRP with rCF 12- to 8-ply,rCF12(5),Bottom,8,1484.1,14.368547
+CFRP with rCF 12- to 8-ply,rCF12(6),Top,0,686.0,1.08228571
+CFRP with rCF 12- to 8-ply,rCF12(6),Top,1,749.7,3.57142857
+CFRP with rCF 12- to 8-ply,rCF12(6),Top,2,923.9,3.89142857
+CFRP with rCF 12- to 8-ply,rCF12(6),Top,3,1449.9,9.01828571
+CFRP with rCF 12- to 8-ply,rCF12(6),Top,4,1531.4,10.5554286
+CFRP with rCF 12- to 8-ply,rCF12(6),Bottom,0,380.8,0.06742857
+CFRP with rCF 12- to 8-ply,rCF12(6),Bottom,1,560.4,2.21028571
+CFRP with rCF 12- to 8-ply,rCF12(6),Bottom,2,749.7,3.06057143
+CFRP with rCF 12- to 8-ply,rCF12(6),Bottom,3,923.9,3.84114286
+CFRP with rCF 12- to 8-ply,rCF12(6),Bottom,4,1242.8,6.46628571
+CFRP with rCF 12- to 8-ply,rCF12(6),Bottom,5,1334.8,7.92228571
+CFRP with rCF 12- to 8-ply,rCF12(6),Bottom,6,1449.9,9.952
+CFRP with rCF 12- to 8-ply,rCF12(6),Bottom,7,1544.4,13.0274286
+CFRP with vCF 8- to 6-ply,vCF8(13),Top,0,324.0,0.0
+CFRP with vCF 8- to 6-ply,vCF8(13),Top,1,544.4,0.03550432
+CFRP with vCF 8- to 6-ply,vCF8(13),Top,2,668.8,0.09118156
+CFRP with vCF 8- to 6-ply,vCF8(13),Top,3,873.7,0.33567723
+CFRP with vCF 8- to 6-ply,vCF8(13),Top,4,1101.3,1.35884726
+CFRP with vCF 8- to 6-ply,vCF8(13),Top,5,1362.1,2.58132565
+CFRP with vCF 8- to 6-ply,vCF8(13),Top,6,1813.9,4.8826513
+CFRP with vCF 8- to 6-ply,vCF8(13),Top,7,1944.6,5.46847262
+CFRP with vCF 8- to 6-ply,vCF8(13),Top,8,1952.7,6.93706052
+CFRP with vCF 8- to 6-ply,vCF8(13),Bottom,0,324.0,0.0
+CFRP with vCF 8- to 6-ply,vCF8(13),Bottom,1,359.2,0.01371758
+CFRP with vCF 8- to 6-ply,vCF8(13),Bottom,2,544.4,0.03550432
+CFRP with vCF 8- to 6-ply,vCF8(13),Bottom,3,873.7,0.82708934
+CFRP with vCF 8- to 6-ply,vCF8(13),Bottom,4,1101.3,1.46536023
+CFRP with vCF 8- to 6-ply,vCF8(13),Bottom,5,1362.1,2.82985591
+CFRP with vCF 8- to 6-ply,vCF8(13),Bottom,6,1813.9,4.42270893
+CFRP with vCF 8- to 6-ply,vCF8(13),Bottom,7,1944.6,5.85175793
+CFRP with vCF 8- to 6-ply,vCF8(13),Bottom,8,1952.7,7.06213256
+CFRP with vCF 8- to 6-ply,vCF8(14),Top,0,337.7,0.0
+CFRP with vCF 8- to 6-ply,vCF8(14),Top,1,523.5,0.02545455
+CFRP with vCF 8- to 6-ply,vCF8(14),Top,2,578.4,0.12812121
+CFRP with vCF 8- to 6-ply,vCF8(14),Top,3,752.0,0.38775758
+CFRP with vCF 8- to 6-ply,vCF8(14),Top,4,877.9,0.86121212
+CFRP with vCF 8- to 6-ply,vCF8(14),Top,5,1046.6,1.26763636
+CFRP with vCF 8- to 6-ply,vCF8(14),Top,6,1344.6,2.07624242
+CFRP with vCF 8- to 6-ply,vCF8(14),Top,7,1405.9,3.74860606
+CFRP with vCF 8- to 6-ply,vCF8(14),Top,8,1747.1,5.63309091
+CFRP with vCF 8- to 6-ply,vCF8(14),Top,9,1817.6,5.68569697
+CFRP with vCF 8- to 6-ply,vCF8(14),Top,10,1900.0,5.73830303
+CFRP with vCF 8- to 6-ply,vCF8(14),Top,11,1939.7,5.7510303
+CFRP with vCF 8- to 6-ply,vCF8(14),Bottom,0,337.7,0.0
+CFRP with vCF 8- to 6-ply,vCF8(14),Bottom,1,523.5,0.05345455
+CFRP with vCF 8- to 6-ply,vCF8(14),Bottom,2,578.4,0.1230303
+CFRP with vCF 8- to 6-ply,vCF8(14),Bottom,3,752.0,0.19430303
+CFRP with vCF 8- to 6-ply,vCF8(14),Bottom,4,877.9,1.00375758
+CFRP with vCF 8- to 6-ply,vCF8(14),Bottom,5,1046.6,1.5849697
+CFRP with vCF 8- to 6-ply,vCF8(14),Bottom,6,1344.6,2.06436364
+CFRP with vCF 8- to 6-ply,vCF8(14),Bottom,7,1405.9,4.43333334
+CFRP with vCF 8- to 6-ply,vCF8(14),Bottom,8,1747.1,5.80109092
+CFRP with vCF 8- to 6-ply,vCF8(14),Bottom,9,1817.6,5.85709092
+CFRP with vCF 8- to 6-ply,vCF8(14),Bottom,10,1900.0,5.96654547
+CFRP with vCF 8- to 6-ply,vCF8(14),Bottom,11,1939.7,5.98096971
+CFRP with vCF 8- to 6-ply,vCF8(17),Top,0,487.7,0.02933333
+CFRP with vCF 8- to 6-ply,vCF8(17),Top,1,554.0,0.21244444
+CFRP with vCF 8- to 6-ply,vCF8(17),Top,2,769.0,1.32888889
+CFRP with vCF 8- to 6-ply,vCF8(17),Top,3,960.8,1.68622222
+CFRP with vCF 8- to 6-ply,vCF8(17),Top,4,1216.5,3.80533333
+CFRP with vCF 8- to 6-ply,vCF8(17),Top,5,1439.6,5.08533333
+CFRP with vCF 8- to 6-ply,vCF8(17),Bottom,0,285.5,0.04266667
+CFRP with vCF 8- to 6-ply,vCF8(17),Bottom,1,365.1,0.09244444
+CFRP with vCF 8- to 6-ply,vCF8(17),Bottom,2,487.7,0.19288889
+CFRP with vCF 8- to 6-ply,vCF8(17),Bottom,3,554.0,0.26488889
+CFRP with vCF 8- to 6-ply,vCF8(17),Bottom,4,593.3,0.872
+CFRP with vCF 8- to 6-ply,vCF8(17),Bottom,5,769.0,0.95022222
+CFRP with vCF 8- to 6-ply,vCF8(17),Bottom,6,960.8,1.97866667
+CFRP with vCF 8- to 6-ply,vCF8(17),Bottom,7,1185.3,2.92
+CFRP with vCF 8- to 6-ply,vCF8(17),Bottom,8,1216.5,3.94666667
+CFRP with vCF 8- to 6-ply,vCF8(17),Bottom,9,1439.6,4.06044444
+CFRP with vCF 8- to 6-ply,vCF8(17),Bottom,10,1650.3,4.92888889
+CFRP with vCF 12- to 8-ply,vCF12(8),Top,0,257.0,0.0
+CFRP with vCF 12- to 8-ply,vCF12(8),Top,1,289.5,0.0392
+CFRP with vCF 12- to 8-ply,vCF12(8),Top,2,377.6,0.06496
+CFRP with vCF 12- to 8-ply,vCF12(8),Top,3,476.3,0.39312
+CFRP with vCF 12- to 8-ply,vCF12(8),Top,4,509.8,1.15024
+CFRP with vCF 12- to 8-ply,vCF12(8),Top,5,574.9,2.23888
+CFRP with vCF 12- to 8-ply,vCF12(8),Top,6,712.3,2.23888
+CFRP with vCF 12- to 8-ply,vCF12(8),Top,7,762.3,4.18432
+CFRP with vCF 12- to 8-ply,vCF12(8),Top,8,770.9,5.14304
+CFRP with vCF 12- to 8-ply,vCF12(8),Top,9,1041.9,5.38272
+CFRP with vCF 12- to 8-ply,vCF12(8),Top,10,1215.3,5.908
+CFRP with vCF 12- to 8-ply,vCF12(8),Top,11,1513.0,11.80704
+CFRP with vCF 12- to 8-ply,vCF12(8),Top,12,1588.4,13.552
+CFRP with vCF 12- to 8-ply,vCF12(8),Bottom,0,377.6,0.0
+CFRP with vCF 12- to 8-ply,vCF12(8),Bottom,1,476.3,0.45472
+CFRP with vCF 12- to 8-ply,vCF12(8),Bottom,2,509.8,1.16704
+CFRP with vCF 12- to 8-ply,vCF12(8),Bottom,3,574.9,1.72144
+CFRP with vCF 12- to 8-ply,vCF12(8),Bottom,4,712.3,1.72144
+CFRP with vCF 12- to 8-ply,vCF12(8),Bottom,5,762.3,4.18208
+CFRP with vCF 12- to 8-ply,vCF12(8),Bottom,6,770.9,5.19904
+CFRP with vCF 12- to 8-ply,vCF12(8),Bottom,7,1041.9,5.28192
+CFRP with vCF 12- to 8-ply,vCF12(8),Bottom,8,1215.3,5.92928
+CFRP with vCF 12- to 8-ply,vCF12(8),Bottom,9,1513.0,9.22992
+CFRP with vCF 12- to 8-ply,vCF12(8),Bottom,10,1558.3,10.20768
+CFRP with vCF 12- to 8-ply,vCF12(8),Bottom,11,1561.7,11.82384
+CFRP with vCF 12- to 8-ply,vCF12(8),Bottom,12,1588.4,13.52848
+CFRP with vCF 12- to 8-ply,vCF12(9),Top,0,344.3,0.0
+CFRP with vCF 12- to 8-ply,vCF12(9),Top,1,409.5,0.06288136
+CFRP with vCF 12- to 8-ply,vCF12(9),Top,2,534.8,0.08898305
+CFRP with vCF 12- to 8-ply,vCF12(9),Top,3,624.0,0.25271186
+CFRP with vCF 12- to 8-ply,vCF12(9),Top,4,752.7,1.97423729
+CFRP with vCF 12- to 8-ply,vCF12(9),Top,5,1110.5,4.02095775
+CFRP with vCF 12- to 8-ply,vCF12(9),Top,6,1204.5,6.14107042
+CFRP with vCF 12- to 8-ply,vCF12(9),Top,7,1291.6,7.79898592
+CFRP with vCF 12- to 8-ply,vCF12(9),Top,8,1416.2,8.87639437
+CFRP with vCF 12- to 8-ply,vCF12(9),Top,9,1642.8,10.371831
+CFRP with vCF 12- to 8-ply,vCF12(9),Top,10,1700.4,14.0315493
+CFRP with vCF 12- to 8-ply,vCF12(9),Top,11,1715.7,14.1467042
+CFRP with vCF 12- to 8-ply,vCF12(9),Bottom,0,344.3,0.0
+CFRP with vCF 12- to 8-ply,vCF12(9),Bottom,1,409.5,0.02610169
+CFRP with vCF 12- to 8-ply,vCF12(9),Bottom,2,534.8,0.04627119
+CFRP with vCF 12- to 8-ply,vCF12(9),Bottom,3,624.0,0.14949153
+CFRP with vCF 12- to 8-ply,vCF12(9),Bottom,4,677.4,0.26694915
+CFRP with vCF 12- to 8-ply,vCF12(9),Bottom,5,752.7,1.1840678
+CFRP with vCF 12- to 8-ply,vCF12(9),Bottom,6,1110.5,2.71166197
+CFRP with vCF 12- to 8-ply,vCF12(9),Bottom,7,1204.5,5.41701408
+CFRP with vCF 12- to 8-ply,vCF12(9),Bottom,8,1291.6,7.65228169
+CFRP with vCF 12- to 8-ply,vCF12(9),Bottom,9,1416.2,9.25183099
+CFRP with vCF 12- to 8-ply,vCF12(9),Bottom,10,1642.8,10.2756056
+CFRP with vCF 12- to 8-ply,vCF12(9),Bottom,11,1700.4,13.796507
+CFRP with vCF 12- to 8-ply,vCF12(9),Bottom,12,1715.7,14.0047324
+CFRP with vCF 12- to 8-ply,vCF12(12),Top,0,205.4,0.28497778
+CFRP with vCF 12- to 8-ply,vCF12(12),Top,1,333.2,0.31111111
+CFRP with vCF 12- to 8-ply,vCF12(12),Top,2,424.7,0.32604444
+CFRP with vCF 12- to 8-ply,vCF12(12),Top,3,555.2,0.66453333
+CFRP with vCF 12- to 8-ply,vCF12(12),Top,4,685.6,0.67448889
+CFRP with vCF 12- to 8-ply,vCF12(12),Top,5,799.5,1.7248
+CFRP with vCF 12- to 8-ply,vCF12(12),Top,6,987.0,2.47271111
+CFRP with vCF 12- to 8-ply,vCF12(12),Top,7,1132.0,4.76995556
+CFRP with vCF 12- to 8-ply,vCF12(12),Top,8,1255.0,5.44444444
+CFRP with vCF 12- to 8-ply,vCF12(12),Top,9,1440.8,6.80213333
+CFRP with vCF 12- to 8-ply,vCF12(12),Top,10,1525.6,8.71235556
+CFRP with vCF 12- to 8-ply,vCF12(12),Bottom,0,333.2,0.07342222
+CFRP with vCF 12- to 8-ply,vCF12(12),Bottom,1,424.7,0.22773333
+CFRP with vCF 12- to 8-ply,vCF12(12),Bottom,2,685.6,1.31537778
+CFRP with vCF 12- to 8-ply,vCF12(12),Bottom,3,799.5,1.67875556
+CFRP with vCF 12- to 8-ply,vCF12(12),Bottom,4,1132.0,4.31573333
+CFRP with vCF 12- to 8-ply,vCF12(12),Bottom,5,1440.8,6.29315556
+CFRP with vCF 12- to 8-ply,vCF12(12),Bottom,6,1525.6,7.11822222
+CFRP with vCF 12- to 8-ply,vCF12(13),Top,0,234.5,0.11630769
+CFRP with vCF 12- to 8-ply,vCF12(13),Top,1,388.2,0.19061538
+CFRP with vCF 12- to 8-ply,vCF12(13),Top,2,546.5,0.95846154
+CFRP with vCF 12- to 8-ply,vCF12(13),Top,3,596.9,2.00523077
+CFRP with vCF 12- to 8-ply,vCF12(13),Top,4,687.3,2.24861538
+CFRP with vCF 12- to 8-ply,vCF12(13),Top,5,847.6,3.64969231
+CFRP with vCF 12- to 8-ply,vCF12(13),Top,6,997.3,5.46861538
+CFRP with vCF 12- to 8-ply,vCF12(13),Top,7,1178.5,5.74753846
+CFRP with vCF 12- to 8-ply,vCF12(13),Top,8,1434.2,8.23738462
+CFRP with vCF 12- to 8-ply,vCF12(13),Top,9,1479.0,8.84153846
+CFRP with vCF 12- to 8-ply,vCF12(13),Top,10,1520.0,11.7266154
+CFRP with vCF 12- to 8-ply,vCF12(13),Bottom,0,388.2,0.04953846
+CFRP with vCF 12- to 8-ply,vCF12(13),Bottom,1,546.5,0.14
+CFRP with vCF 12- to 8-ply,vCF12(13),Bottom,2,596.9,2.16676923
+CFRP with vCF 12- to 8-ply,vCF12(13),Bottom,3,687.3,2.21846154
+CFRP with vCF 12- to 8-ply,vCF12(13),Bottom,4,847.6,2.54153846
+CFRP with vCF 12- to 8-ply,vCF12(13),Bottom,5,1099.4,2.95507692
+CFRP with vCF 12- to 8-ply,vCF12(13),Bottom,6,1434.2,8.71876923
+CFRP with vCF 12- to 8-ply,vCF12(13),Bottom,7,1520.0,10.444
