@@ -98,7 +98,8 @@ for a,mk in zip(A,['o','s','^']):
     for i,m in enumerate(mats):
         for j,L in enumerate(Ls):
             o=O[('ord',m)][(a,L)][0]; qq=q[a][i,j]
-            if np.isfinite(o) and np.isfinite(qq): x.append(o); y.append(qq)
+            qlc=np.isfinite(qq) and abs(qq-d[d.mat==m].s.min())<1   # left-censored: excluded
+            if np.isfinite(o) and np.isfinite(qq) and not qlc: x.append(o); y.append(qq)
     x=np.array(x);y=np.array(y)
     ax.scatter(x,y,s=12,marker=mk,facecolors='none',edgecolors=[C86,'#555',C128][A.index(a)],lw=.8,label=f'$\\sigma_{{{int(a*100)}}}$ (n={len(x)}, r={np.corrcoef(x,y)[0,1]:.2f})')
 ax.plot([200,2000],[200,2000],color='#999',lw=.6,ls='--'); ax.set_xlim(200,2000); ax.set_ylim(200,2000)

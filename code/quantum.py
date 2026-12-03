@@ -31,19 +31,21 @@ def encode(g,specs,smin,smax,use_spec):
         return np.c_[z,(np.cos(th)+1)/2,(np.sin(th)+1)/2,side]
     return np.c_[z,side]
 GRID=list(itertools.product([0.55,0.70,0.85],[1,2,3],[0.8,2.0,5.0]))
-def fit_eval(U,y,tr,te,alpha,reps,C,calib):
+def fit_eval(g,specs,use_spec,y,tr,te,alpha,reps,C,calib):
+    # min-max scaling parameters are estimated from the training partition only
+    smin,smax=g.s.values[tr].min(),g.s.values[tr].max()
+    U=encode(g,specs,smin,smax,use_spec)
     S=states(U,alpha,reps); Ktr=K(S[tr],S[tr]); Kte=K(S[te],S[tr])
-    if calib=='svc':
-        m=SVC(kernel='precomputed',C=C,class_weight='balanced',probability=True,random_state=0).fit(Ktr,y[tr])
-        return m.predict_proba(Kte)[:,1], (lambda Snew: m.predict_proba(K(Snew,S[tr]))[:,1])
-def select(g,U,y,tr,specs_tr,calib):
-    best=None; Kin=min(5,len(set(specs_tr)))
-    gtr=g.spec.values[tr]
+    m=SVC(kernel='precomputed',C=C,class_weight='balanced',probability=True,random_state=0).fit(Ktr,y[tr])
+    def pred_df(gg): return m.predict_proba(K(states(encode(gg,specs,smin,smax,use_spec),alpha,reps),S[tr]))[:,1]
+    return m.predict_proba(Kte)[:,1], pred_df
+def select(g,specs,use_spec,y,tr,calib):
+    best=None; gtr=g.spec.values[tr]; Kin=min(5,len(set(gtr)))
     for a,r,C in GRID:
-        ps=np.full(len(tr),np.nan); bad=False
+        ps=np.full(len(tr),np.nan)
         for itr,ite in GroupKFold(Kin).split(tr,groups=gtr):
             if y[tr][itr].min()==y[tr][itr].max(): ps[ite]=y[tr][itr].mean(); continue
-            ps[ite],_=fit_eval(U,y,tr[itr],tr[ite],a,r,C,calib)
+            ps[ite],_=fit_eval(g,specs,use_spec,y,tr[itr],tr[ite],a,r,C,calib)
         b=brier_score_loss(y[tr],ps)
         if best is None or b<best[0]: best=(b,a,r,C)
     return best[1:]
@@ -52,7 +54,7 @@ def run(use_spec,calib='svc',mats_=mats,Ls_=Ls):
     for i,m in enumerate(mats):
         if m not in mats_: continue
         g=d[d.mat==m].reset_index(drop=True); specs=sorted(g.spec.unique())
-        smin,smax=g.s.min(),g.s.max(); U=encode(g,specs,smin,smax,use_spec); Kf=min(5,len(specs))
+        smin,smax=g.s.min(),g.s.max(); Kf=min(5,len(specs))
         grid=np.linspace(smin,smax,220); D=0.02*(smax-smin)
         for j,Lc in enumerate(Ls):
             if Lc not in Ls_: continue
@@ -62,19 +64,19 @@ def run(use_spec,calib='svc',mats_=mats,Ls_=Ls):
             p=np.full(len(g),np.nan)
             for tr,te in GroupKFold(Kf).split(g,y,g.spec):
                 if y[tr].min()==y[tr].max(): p[te]=y[tr].mean(); continue
-                a,r,C=select(g,U,y,tr,g.spec.values[tr],calib)
-                p[te],_=fit_eval(U,y,tr,te,a,r,C,calib)
+                a,r,C=select(g,specs,use_spec,y,tr,calib)
+                p[te],_=fit_eval(g,specs,use_spec,y,tr,te,a,r,C,calib)
             auc=roc_auc_score(y,p) if 0<y.sum()<len(y) else np.nan
             ev.append((m,Lc,brier_score_loss(y,p),auc))
             # final curve on all data
-            alltr=np.arange(len(g)); a,r,C=select(g,U,y,alltr,g.spec.values,calib)
-            _,pred=fit_eval(U,y,alltr,alltr[:1],a,r,C,calib)
+            alltr=np.arange(len(g)); a,r,C=select(g,specs,use_spec,y,alltr,calib)
+            _,pred=fit_eval(g,specs,use_spec,y,alltr,alltr[:1],a,r,C,calib)
             P=np.zeros(len(grid)); W=np.zeros(len(grid))
             for (sp,sd),h in g.groupby(['spec','side']):
                 msk=(grid>=h.s.min()-D)&(grid<=h.s.max()+D)
                 if not msk.any(): continue
                 gg=pd.DataFrame({'s':grid[msk],'side':sd,'spec':sp})
-                P[msk]+=pred(states(encode(gg,specs,smin,smax,use_spec),a,r)); W[msk]+=1
+                P[msk]+=pred(gg); W[msk]+=1
             pc=np.where(W>0,P/np.maximum(W,1),np.nan)
             for a_ in A:
                 q=pc[~np.isnan(pc)]; gq=grid[~np.isnan(pc)]
